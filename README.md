@@ -2,7 +2,7 @@
 
 An interactive, executive-level **Power BI** dashboard designed to identify key drivers of customer churn, quantify monthly revenue at risk, and uncover actionable retention strategies.
 
-![Telco Customer Churn & Retention Dashboard](churn_dashboard.png)
+![Telco Customer Churn & Retention Dashboard](dashboard/churn_dashboard.png)
 
 ## Project Overview
 Customer attrition directly impacts recurring revenue in subscription-based telecom businesses. This project transforms raw customer telemetry and billing records into a clear visual story—highlighting high-risk segments through intentional color coding (**Coral Red** for high-churn risk indicators, **Slate Gray** for neutral benchmarks, and **Dark Navy** for executive KPIs).
